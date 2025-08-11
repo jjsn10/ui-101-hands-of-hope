@@ -1,21 +1,482 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8"/>
-  <link rel="icon" type="image/svg+xml" href="/images/ensign.png"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Title</title>
-  <script src="main.js" type="module" defer></script>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css"/>
-</head>
-<body>
-<main>
-  <h1>TODO</h1>
-  <!-- todo -->
-</main>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/images/ensign.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home | Hands of Hope</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <script src="main.js" type="module" defer></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              lora: ["Lora", "serif"],
+              montserrat: ["Montserrat", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="bg-white text-slate-900 px-0 py-0">
+    <!-- Navbar -->
+    <nav class="flex justify-between items-center py-0 border-b border-slate-200 pr-[69px] pl-[60px]">
+      <div class="flex items-center space-x-2 p-2"><img src="/images/logo.png" alt="Logo" class="w-[248px] h-[80px]" /></div>
+      <ul class="hidden md:flex space-x-[53px] text-[20px] font-normal text-[#2B4159] font-lora">
+        <li><a href="#" class="hover:text-slate-900">Home</a></li>
+        <li><a href="#" class="hover:text-slate-900">Why Hands of Hope</a></li>
+        <li><a href="#" class="hover:text-slate-900">How it works?</a></li>
+        <li><a href="#" class="hover:text-slate-900">Contact Us</a></li>
+      </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <!--<main class="flex flex-col-reverse md:flex-row justify-between min-h-screen pt-0 pb-10 m-0">-->
+
+    <main class="flex flex-col justify-between min-h-screen pt-0 pb-0 m-0">
+      <div class="flex flex-col md:flex-row items-center justify-between w-full bg-[#385576] p-[0px] gap-0">
+        <!-- Left: Text -->
+        <div class="md:w-1/2 space-y-6 p-10 text-center md:text-left">
+          <h1 class="text-2xl md:text-4xl font-bold text-[#F67638] font-montserrat text-center">Connect. Server. Transform</h1>
+          <h2 class="text-xl font-medium text-[#F5A645] text-center">Find your perfect volunteer opportunity or the right helpers for your cause, all in one place.</h2>
+          <p class="text-base text-sm text-[#FFFFFF] font-lora text-center">
+            Hands of Hope bridges the gap between passionate volunteers and meaningful opportunities worldwide. Whether you're looking to make a difference in your neighborhood or across the globe, our platform makes it simple to discover, connect, and
+            engage with causes that matter to you.
+          </p>
+          <div class="flex justify-center md:justify-center">
+            <button class="mt-4 px-6 py-3 bg-[#F67638] text-white rounded-lg hover:bg-[#F67638] font-montserrat">Get Started Now</button>
+          </div>
+        </div>
+
+        <!-- Right: Image -->
+        <div class="md:w-1/2">
+          <img src="/images/image-hero.png" alt="Hero" class="w-full h-auto rounded shadow" />
+        </div>
+      </div>
+      <div class="w-full mt-10 mb-10 py-10 text-center">
+        <h2 class="text-xl font-bold text-[#2B4159] mb-12">Trusted by Leading Organizations</h2>
+        <ul class="flex flex-col md:flex-row justify-center items-center gap-6 space-x-32">
+          <li class="relative w-32 h-16">
+            <img src="/images/lds-logo-Black.png" alt="Logo 1 Gray" class="absolute inset-0 w-full h-full object-contain transition-opacity duration-300 opacity-100 hover:opacity-0" />
+            <img src="/images/lds-logo-Blue.png" alt="Logo 1 Color" class="absolute inset-0 w-full h-full object-contain transition-opacity duration-300 opacity-0 hover:opacity-100" />
+          </li>
+          <li class="relative w-32 h-16">
+            <img src="/images/American-RedCross-Black.png" alt="Logo 1 Gray" class="absolute inset-0 w-full h-full object-contain transition-opacity duration-300 opacity-100 hover:opacity-0" />
+            <img src="/images/American-RedCross-Red.png" alt="Logo 1 Color" class="absolute inset-0 w-full h-full object-contain transition-opacity duration-300 opacity-0 hover:opacity-100" />
+          </li>
+          <li class="relative w-32 h-16">
+            <img src="/images/Unicef-Black.png" alt="Logo 1 Gray" class="absolute inset-0 w-full h-full object-contain transition-opacity duration-300 opacity-100 hover:opacity-0" />
+            <img src="images/Unicef-Green.png" alt="Logo 1 Color" class="absolute inset-0 w-full h-full object-contain transition-opacity duration-300 opacity-0 hover:opacity-100" />
+          </li>
+          <li class="relative w-32 h-16">
+            <img src="/images/World-Health-Black.png" alt="Logo 1 Gray" class="absolute inset-0 w-full h-full object-contain transition-opacity duration-300 opacity-100 hover:opacity-0" />
+            <img src="/images/World-Health-Blue.png" alt="Logo 1 Color" class="absolute inset-0 w-full h-full object-contain transition-opacity duration-300 opacity-0 hover:opacity-100" />
+          </li>
+        </ul>
+      </div>
+      <div class="flex flex-col md:flex-row items-center justify-between w-full bg-[#F5A645]/[.50] p-[60px] gap-0 px-48">
+        <div class="md:w-4/5 mx-auto">
+          <img src="/images/Feature-1.png" alt="Volunteer" class="w-4/6 h-auto mx-0" />
+        </div>
+        <div class="md:w-5/6 space-y-6 text-center md:text-right">
+          <h2 class="text-4xl font-bold font-montserrat mb-12 text-[#F67638]">Service Made Simple</h2>
+          <h3 class="text-xl font-medium text-[#2B4159] font-montserrat">Discover opportunities that match your skills, schedule, and passion.</h3>
+          <p class="text-base text-[#202140] font-lora">
+            Our intelligent matching system helps you find the perfect fit for your unique talents and availability. Track your impact, build a service portfolio, and connect with like-minded volunteers—all through our intuitive, mobile-friendly platform.
+            From one-time events to ongoing commitments, Hands of Hope puts meaningful service at your fingertips.
+          </p>
+          <p>
+            <a href="#" class="md:text-right underline text-[#C78528] text-lora">Find your opportunity</a>
+          </p>
+        </div>
+      </div>
+      <div class="flex flex-col md:flex-row-reverse items-center justify-between w-full bg-[#FFFFFF]/[.50] p-[60px] gap-0 px-48">
+        <div class="md:w-4/5 mx-auto">
+          <img src="/images/Feature-2.png" alt="Volunteer" class="w-4/6 h-auto mx-auto" />
+        </div>
+        <div class="md:w-5/6 space-y-6 text-center md:text-left">
+          <h2 class="text-4xl font-bold font-montserrat mb-12 text-[#F67638]">Amplify Your Community Impact</h2>
+          <h3 class="text-xl font-medium text-[#2B4159] font-montserrat">The right volunteers make all the difference.</h3>
+          <p class="text-base text-[#202140] font-lora">
+            Community organizations thrive when they have access to dedicated volunteers. Our platform helps you broadcast your needs, manage volunteer registrations, and coordinate efforts efficiently. From neighborhood clean-ups to global initiatives,
+            Hands of Hope connects you with passionate individuals ready to support your cause—letting you focus on creating maximum impact.
+          </p>
+          <p>
+            <a href="#" class="md:text-right underline text-[#C78528] text-lora">Register your organization</a>
+          </p>
+        </div>
+      </div>
+      <div class="flex flex-col md:flex-column items-center justify-between w-full bg-[#C78528]/[.10] p-[0px] gap-0 px-0">
+        <div class="w-2/6 text-center mt-32 mb-10">
+          <h2 class="md:text-5xl font-bold text-[#F67638] font-montserrat">Join the Global Movement of Hope</h2>
+          <h3 class="md:text-lg text-[#202140] font-montserrat my-6">One platform. Countless ways to make a difference.</h3>
+        </div>
+        <div class="full-width"><img src="images/Rectangle 1.png" alt="" /></div>
+        <div class="w-5/6 text-center px-48">
+          <h2 class="font-montserrat text-[#C78528] font-medium text-2xl underline my-12">Start Your Journey</h2>
+          <p class="font-montserrat text-[#202140]">
+            Every day, thousands of volunteers and organizations around the world connect through Hands of Hope to create meaningful change. Whether you're looking to serve or seeking volunteers, becoming part of our community takes just minutes—and the
+            impact lasts a lifetime.
+          </p>
+        </div>
+        <div class="flex justify-center md:justify-center gap-12 mb-24">
+          <button class="mt-6 px-6 py-3 bg-[#F67638] text-white rounded-lg hover:bg-[#C78528] font-montserrat">I Want to Volunteer</button>
+          <button class="mt-6 px-6 py-3 bg-[#C78528] text-white rounded-lg hover:bg-[#F67638] font-montserrat">I Need Volunteers</button>
+        </div>
+      </div>
+      <!-- Carrousel start-->
+      <div class="bg-gray-50 min-h-screen flex items-center justify-center p-12">
+        <div class="max-w-7xl w-full mx-auto px-4">
+          <div class="text-center mb-16">
+            <h2 class="text-4xl font-bold text-[#F67638] mb-4 font-montserrat">Real Stories, Real Impact</h2>
+            <!--<div class="w-20 h-1 bg-indigo-600 mx-auto mb-6"></div>-->
+            <p class="text-lg text-gray-600 max-w-lg mx-auto mb-4 font-Inter">See how volunteers and organizations are making a difference through Hands of Hope</p>
+            <h2 class="text-2xl font-normal text-[#C78528] mb-4 font-montserrat">Volunteer Testimonials</h2>
+          </div>
+          <!-- relative -->
+          <div class="relative">
+            <!-- Navigation Arrows -->
+            <button id="prev" class="nav-button absolute left-0 top-1/2 -translate-y-1/2 -ml-4 md:-ml-8 z-10 w-12 h-12 rounded-full bg-white shadow-md flex items-center justify-center text-gray-700 hover:text-white">
+              <i class="fas fa-chevron-left text-xl"></i>
+            </button>
+            <button id="next" class="nav-button absolute right-0 top-1/2 -translate-y-1/2 -mr-4 md:-mr-8 z-10 w-12 h-12 rounded-full bg-white shadow-md flex items-center justify-center text-gray-700 hover:text-white">
+              <i class="fas fa-chevron-right text-xl"></i>
+            </button>
+            <!-- End Navigation Arrows -->
+            <!--</div>-->
+            <!-- End relative-->
+            <!-- Carousel Container -->
+            <div id="carousel" class="overflow-hidden relative">
+              <div id="testimonial-track" class="flex transition-transform duration-500 ease-in-out">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card flex-shrink-0 w-full md:w-1/2 lg:w-1/3 px-4 animate-fade">
+                  <div class="bg-white p-8 rounded-xl shadow-lg h-full border border-gray-100">
+                    <div class="flex items-center mb-4">
+                      <div class="flex space-x-1 text-yellow-400">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                      </div>
+                    </div>
+                    <p class="text-gray-600 mb-6 italic font-montserrat">
+                      "After college, I wanted to volunteer internationally, but was overwhelmed by all the options. Hands of Hope helped me find a verified teaching program in Thailand that aligned perfectly with my experience and values. The built-in
+                      reviews from past volunteers gave me confidence in my choice."
+                    </p>
+                    <div class="flex items-center">
+                      <img
+                        src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=200&h=200&q=80"
+                        alt="Sarah Johnson"
+                        class="w-14 h-14 rounded-full object-cover mr-4 border-2 border-indigo-100"
+                      />
+                      <div>
+                        <h4 class="font-semibold text-gray-800">Sarah Johnson</h4>
+                        <p class="text-gray-500 text-sm">Marketing Director, TechCorp</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card flex-shrink-0 w-full md:w-1/2 lg:w-1/3 px-4 animate-fade">
+                  <div class="bg-white p-8 rounded-xl shadow-lg h-full border border-gray-100">
+                    <div class="flex items-center mb-4">
+                      <div class="flex space-x-1 text-yellow-400">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                      </div>
+                    </div>
+                    <p class="text-gray-600 mb-6 italic font-montserrat">
+                      "As a software developer, I wanted to use my skills for good, but didn’t know where to start. Through Hands of Hope, I found a nonprofit that needed help building their website. Now I volunteer remotely for two hours each week, making
+                      a difference without even leaving my apartment!"
+                    </p>
+                    <div class="flex items-center">
+                      <img
+                        src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=200&h=200&q=80"
+                        alt="Michael Chen"
+                        class="w-14 h-14 rounded-full object-cover mr-4 border-2 border-indigo-100"
+                      />
+                      <div>
+                        <h4 class="font-semibold text-gray-800">Michael Chen</h4>
+                        <p class="text-gray-500 text-sm">CTO, InnovateSoft</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card flex-shrink-0 w-full md:w-1/2 lg:w-1/3 px-4 animate-fade">
+                  <div class="bg-white p-8 rounded-xl shadow-lg h-full border border-gray-100">
+                    <div class="flex items-center mb-4">
+                      <div class="flex space-x-1 text-yellow-400">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                      </div>
+                    </div>
+                    <p class="text-gray-600 mb-6 italic font-montserrat">
+                      "As a small literacy nonprofit, we couldn’t afford volunteer management software. Hands of Hope provided exactly what we needed at no cost. We’ve been able to expand our after-school reading program to three new locations because of
+                      the volunteers we’ve connected with."
+                    </p>
+                    <div class="flex items-center">
+                      <img
+                        src="https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=200&h=200&q=80"
+                        alt="Emma Rodriguez"
+                        class="w-14 h-14 rounded-full object-cover mr-4 border-2 border-indigo-100"
+                      />
+                      <div>
+                        <h4 class="font-semibold text-gray-800">Emma Rodriguez</h4>
+                        <p class="text-gray-500 text-sm">CEO, DesignHub</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Testimonial 4 -->
+                <div class="testimonial-card flex-shrink-0 w-full md:w-1/2 lg:w-1/3 px-4 animate-fade">
+                  <div class="bg-white p-8 rounded-xl shadow-lg h-full border border-gray-100">
+                    <div class="flex items-center mb-4">
+                      <div class="flex space-x-1 text-yellow-400">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                      </div>
+                    </div>
+                    <p class="text-gray-600 mb-6 italic font-montserrat">
+                      "After college, I wanted to volunteer internationally, but was overwhelmed by all the options. Hands of Hope helped me find a verified teaching program in Thailand that aligned perfectly with my experience and values. The built-in
+                      reviews from past volunteers gave me confidence in my choice."
+                    </p>
+                    <div class="flex items-center">
+                      <img
+                        src="https://images.unsplash.com/photo-1599566150163-29194dcaad36?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=200&h=200&q=80"
+                        alt="David Wilson"
+                        class="w-14 h-14 rounded-full object-cover mr-4 border-2 border-indigo-100"
+                      />
+                      <div>
+                        <h4 class="font-semibold text-gray-800">David Wilson</h4>
+                        <p class="text-gray-500 text-sm">Operations Manager, GlobalLogix</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- End Carousel Container -->
+            <!-- Indicators -->
+            <div class="flex justify-center mt-12 space-x-3">
+              <button class="indicator-dot w-3 h-3 rounded-full bg-gray-300 transition-all duration-300 active-dot"></button>
+              <button class="indicator-dot w-3 h-3 rounded-full bg-gray-300 transition-all duration-300"></button>
+              <button class="indicator-dot w-3 h-3 rounded-full bg-gray-300 transition-all duration-300"></button>
+              <button class="indicator-dot w-3 h-3 rounded-full bg-gray-300 transition-all duration-300"></button>
+            </div>
+            <!-- End Indicators -->
+          </div>
+        </div>
+      </div>
+      <!-- Carrousel end-->
+      <!-- Footer -->
+      <footer class="bg-[#385576]/[.20] py-12">
+        <!-- Subscription Section -->
+        <div class="text-center mb-6 px-4">
+          <h2 class="text-orange-500 text-2xl font-bold font-Montserrat">Stay Informed, Stay Inspired</h2>
+          <p class="text-gray-600 font-Montserrat mt-2 mb-8">Get The Latest Volunteer Opportunities And Impact Stories Delivered To Your Inbox.</p>
+          <div class="mt-4 flex justify-center items-center">
+            <input type="email" placeholder="email@gmail.com" class="px-4 py-2 border rounded-l-full focus:outline-none focus:ring focus:border-blue-300" />
+            <button class="bg-orange-500 text-white px-4 py-2 rounded-r-full hover:bg-orange-600">Subscribe Now</button>
+          </div>
+        </div>
+
+        <hr class="w-1/2 mx-auto my-8 border-[#385576]" />
+
+        <!-- Footer Links -->
+        <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-6 gap-y-8 text-center md:text-left px-[10%] font-Montserrat">
+          <!-- For Volunteers -->
+          <div>
+            <h3 class="text-orange-500 font-semibold mb-2">For Volunteers</h3>
+            <ul class="space-y-1 text-gray-600 underline">
+              <li><a href="#">Find Opportunities</a></li>
+              <li><a href="#">Create Profile</a></li>
+              <li><a href="#">Track Impact</a></li>
+              <li><a href="#">Resources</a></li>
+            </ul>
+          </div>
+
+          <!-- For Organizations -->
+          <div>
+            <h3 class="text-orange-500 font-semibold mb-2">For Organizations</h3>
+            <ul class="space-y-1 text-gray-600 underline">
+              <li><a href="#">Register Organization</a></li>
+              <li><a href="#">Post Opportunities</a></li>
+              <li><a href="#">Volunteer Management</a></li>
+              <li><a href="#">Resources</a></li>
+            </ul>
+          </div>
+
+          <!-- About Us -->
+          <div>
+            <h3 class="text-orange-500 font-semibold mb-2">About Us</h3>
+            <ul class="space-y-1 text-gray-600 underline">
+              <li><a href="#">Our Mission</a></li>
+              <li><a href="#">Team</a></li>
+              <li><a href="#">Careers</a></li>
+              <li><a href="#">Blog</a></li>
+            </ul>
+          </div>
+
+          <!-- Resources -->
+          <div>
+            <h3 class="text-orange-500 font-semibold mb-2">Resources</h3>
+            <ul class="space-y-1 text-gray-600 underline">
+              <li><a href="#">Help Center</a></li>
+              <li><a href="#">Guides</a></li>
+              <li><a href="#">Webinars</a></li>
+              <li><a href="#">Community</a></li>
+            </ul>
+          </div>
+
+          <!-- Contact -->
+          <div>
+            <h3 class="text-orange-500 font-semibold mb-2">Contact</h3>
+            <ul class="space-y-1 text-gray-600 underline">
+              <li><a href="#">Support</a></li>
+              <li><a href="#">Email Us</a></li>
+              <li><a href="#">Locations</a></li>
+              <li><a href="#">FAQs</a></li>
+            </ul>
+          </div>
+
+          <!-- Privacy & Terms -->
+          <div>
+            <h3 class="text-orange-500 font-semibold mb-2">Privacy & Terms</h3>
+            <ul class="space-y-1 text-gray-600 underline">
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Terms of Service</a></li>
+              <li><a href="#">Cookie Policy</a></li>
+              <li><a href="#">Accessibility</a></li>
+            </ul>
+          </div>
+        </div>
+      </footer>
+
+      <!-- End Footer -->
+
+      <!-- script for Carrousel-->
+      <script>
+        document.addEventListener("DOMContentLoaded", function () {
+          const track = document.getElementById("testimonial-track");
+          const cards = document.querySelectorAll(".testimonial-card");
+          const prevBtn = document.getElementById("prev");
+          const nextBtn = document.getElementById("next");
+          const dots = document.querySelectorAll(".indicator-dot");
+
+          let currentIndex = 0;
+          const cardWidth = cards[0].offsetWidth;
+          const visibleCards = window.innerWidth >= 1024 ? 3 : window.innerWidth >= 768 ? 2 : 1;
+          const totalCards = cards.length;
+          let autoSlideInterval;
+
+          // Initialize carousel
+          function updateCarousel() {
+            const offset = -currentIndex * cardWidth;
+            track.style.transform = `translateX(${offset}px)`;
+
+            // Update active dot
+            dots.forEach((dot, index) => {
+              dot.classList.toggle("active-dot", index === currentIndex);
+            });
+
+            // Animate cards
+            cards.forEach((card) => {
+              card.classList.remove("animate-fade");
+              void card.offsetWidth; // Trigger reflow
+              card.classList.add("animate-fade");
+            });
+          }
+
+          // Next slide
+          function nextSlide() {
+            currentIndex = (currentIndex + 1) % (totalCards - visibleCards + 1);
+            updateCarousel();
+          }
+
+          // Previous slide
+          function prevSlide() {
+            currentIndex = (currentIndex - 1 + (totalCards - visibleCards + 1)) % (totalCards - visibleCards + 1);
+            updateCarousel();
+          }
+
+          // Auto slide
+          function startAutoSlide() {
+            autoSlideInterval = setInterval(nextSlide, 5000);
+          }
+
+          // Event listeners
+          nextBtn.addEventListener("click", () => {
+            nextSlide();
+            resetAutoSlide();
+          });
+
+          prevBtn.addEventListener("click", () => {
+            prevSlide();
+            resetAutoSlide();
+          });
+
+          dots.forEach((dot, index) => {
+            dot.addEventListener("click", () => {
+              currentIndex = index;
+              updateCarousel();
+              resetAutoSlide();
+            });
+          });
+
+          // Reset auto slide timer
+          function resetAutoSlide() {
+            clearInterval(autoSlideInterval);
+            startAutoSlide();
+          }
+
+          // Pause on hover
+          const carousel = document.getElementById("carousel");
+          carousel.addEventListener("mouseenter", () => {
+            clearInterval(autoSlideInterval);
+          });
+
+          carousel.addEventListener("mouseleave", startAutoSlide);
+
+          // Responsive adjustments
+          window.addEventListener("resize", () => {
+            const newVisibleCards = window.innerWidth >= 1024 ? 3 : window.innerWidth >= 768 ? 2 : 1;
+            if (newVisibleCards !== visibleCards) {
+              currentIndex = 0;
+              updateCarousel();
+            }
+          });
+
+          // Initialize
+          updateCarousel();
+          startAutoSlide();
+        });
+      </script>
+      <!-- End script for Carrousel-->
+    </main>
+  </body>
 </html>
